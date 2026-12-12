@@ -1,0 +1,754 @@
+[
+  {
+    "name": "Kyivan Rus",
+    "leaderName": "Yaroslav the Wise",
+    "adjective": "Rus",
+    "startBias": [
+      "River"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "From the golden domes of Kyiv to the steppes of the Dnipro, your realm unites trade and valor.",
+    "startIntroPart2": "Guard the Route from the Varangians to the Greeks and forge a free Cossack state.",
+    "declaringWar": "Our hosts march from the Dnipro!",
+    "attacked": "You shall break upon the shields of Rus!",
+    "defeated": "Kyiv falls, yet the spirit of freedom endures.",
+    "introduction": "Greetings from Kyiv, crossroads of Europe and the Steppe.",
+    "neutralHello": "Peace be upon your lands.",
+    "hateHello": "Speak quickly before our patience runs thin.",
+    "tradeRequest": "Let us open trade along the great rivers.",
+    "outerColor": [
+      0,
+      87,
+      183
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "favoredReligion": "Eastern Orthodoxy",
+    "uniqueName": "Route from the Varangians to the Greeks",
+    "uniques": [
+      "[+2 Gold] from every [River] tile",
+      "[+15]% [Culture] in cities on [River] tiles",
+      "[+25]% [Production] when constructing [Melee] units"
+    ],
+    "cities": [
+      "Kyiv",
+      "Chernihiv",
+      "Halych",
+      "Lviv",
+      "Pereiaslav",
+      "Chyhyryn",
+      "Sicheslav",
+      "Poltava",
+      "Ostroh",
+      "Kamianets"
+    ]
+  },
+  {
+    "name": "France",
+    "leaderName": "Louis XIV",
+    "adjective": "French",
+    "startBias": [
+      "Grassland"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "France stands as the beacon of European chivalry, art, and revolutionary fervor.",
+    "startIntroPart2": "Lead Europe in culture and diplomacy, and march your Grande Armee to glory.",
+    "declaringWar": "France draws the sword for honor and glory!",
+    "attacked": "You dare challenge the finest army in Europe?",
+    "defeated": "The sun sets on Paris today, but France is eternal.",
+    "introduction": "Welcome to the court of France, center of European civilization.",
+    "neutralHello": "Bonjour.",
+    "hateHello": "Your presence offends the court.",
+    "tradeRequest": "France offers an accord worthy of your realm.",
+    "outerColor": [
+      0,
+      38,
+      115
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "Finest Court of Europe",
+    "uniques": [
+      "[+20]% [Culture] in [Capital]",
+      "Resting point for Influence with City-States is increased by [15]",
+      "[+15]% Strength for [Gunpowder] units"
+    ],
+    "cities": [
+      "Paris",
+      "Reims",
+      "Lyon",
+      "Marseille",
+      "Bordeaux",
+      "Rouen",
+      "Nantes",
+      "Strasbourg",
+      "Toulouse",
+      "Orleans"
+    ]
+  },
+  {
+    "name": "Holy Roman Empire",
+    "leaderName": "Otto I",
+    "adjective": "Imperial",
+    "startBias": [
+      "Hills"
+    ],
+    "preferredVictoryType": "Production",
+    "startIntroPart1": "From the free cities of the Rhine to the coal mines of the Ruhr, Germany unites strength and industry.",
+    "startIntroPart2": "Bind the princes into an industrial juggernaut.",
+    "declaringWar": "The Imperial banner is raised against you!",
+    "attacked": "Iron and discipline will crush your aggression!",
+    "defeated": "The Empire is fractured once more.",
+    "introduction": "Greetings from the Holy Roman Empire.",
+    "neutralHello": "Guten Tag.",
+    "hateHello": "What do you want?",
+    "tradeRequest": "Our guilds propose a mutually profitable exchange.",
+    "outerColor": [
+      50,
+      50,
+      50
+    ],
+    "innerColor": [
+      255,
+      204,
+      0
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "Imperial Principalities",
+    "uniques": [
+      "[+15]% [Production] in all cities",
+      "[+2 Production] from every [Railway Hub]",
+      "[-20]% maintenance cost for [Building]s"
+    ],
+    "cities": [
+      "Aachen",
+      "Cologne",
+      "Mainz",
+      "Nuremberg",
+      "Berlin",
+      "Munich",
+      "Frankfurt",
+      "Dresden",
+      "Hamburg",
+      "Magdeburg"
+    ]
+  },
+  {
+    "name": "Great Britain",
+    "leaderName": "Elizabeth I",
+    "adjective": "British",
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Diplomatic",
+    "startIntroPart1": "Protected by the sea and driven by global commerce, Britain rules the waves.",
+    "startIntroPart2": "Build an unmatched navy and a financial empire spanning every sea.",
+    "declaringWar": "The Royal Navy sets sail to bring you to terms!",
+    "attacked": "Britannia shall never yield to tyranny!",
+    "defeated": "The fleet is sunk and the island falls.",
+    "introduction": "Welcome to Great Britain, mistress of the seas.",
+    "neutralHello": "Good day to you.",
+    "hateHello": "State your business plainly.",
+    "tradeRequest": "British merchants offer fair terms across the waves.",
+    "outerColor": [
+      180,
+      0,
+      20
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "favoredReligion": "Protestantism",
+    "uniqueName": "Rule Britannia",
+    "uniques": [
+      "[+2] Movement for all [Water] units",
+      "[+25]% [Gold] in coastal cities",
+      "[+20]% Strength for [Water] units"
+    ],
+    "cities": [
+      "London",
+      "York",
+      "Bristol",
+      "Liverpool",
+      "Manchester",
+      "Edinburgh",
+      "Birmingham",
+      "Plymouth",
+      "Portsmouth",
+      "Glasgow"
+    ]
+  },
+  {
+    "name": "Spain",
+    "leaderName": "Isabella I",
+    "adjective": "Spanish",
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Forged in the Reconquista and enriched by overseas empires, Spain marches under the cross and crown.",
+    "startIntroPart2": "Command invincible Tercios and claim the wealth of new worlds.",
+    "declaringWar": "By Crown and Faith, we declare war!",
+    "attacked": "Your heresy and pride will be answered with steel!",
+    "defeated": "The empire upon which the sun never set has fallen.",
+    "introduction": "Greetings from the Crown of Spain.",
+    "neutralHello": "Buenos dias.",
+    "hateHello": "Speak and be gone.",
+    "tradeRequest": "Spain offers silver and spice in fair trade.",
+    "outerColor": [
+      200,
+      16,
+      46
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "Gold of the New World",
+    "uniques": [
+      "[+25]% [Gold] in [Capital]",
+      "[+3 Faith] in all cities",
+      "[+15]% Strength when fighting units from a different Religion"
+    ],
+    "cities": [
+      "Toledo",
+      "Seville",
+      "Madrid",
+      "Granada",
+      "Barcelona",
+      "Valencia",
+      "Zaragoza",
+      "Cordoba",
+      "Cadiz",
+      "Bilbao"
+    ]
+  },
+  {
+    "name": "Polish-Lithuanian Commonwealth",
+    "leaderName": "Jan III Sobieski",
+    "adjective": "Polish",
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "A noble republic of golden liberty and thunderous cavalry charges across the European plain.",
+    "startIntroPart2": "Unleash the Winged Hussars to shatter any invader.",
+    "declaringWar": "Our banners ride to war!",
+    "attacked": "You shall learn why Europe fears the Winged Hussars!",
+    "defeated": "The Commonwealth is partitioned, yet Poland is not yet lost.",
+    "introduction": "Greetings from the Polish-Lithuanian Commonwealth.",
+    "neutralHello": "Witaj.",
+    "hateHello": "What brings you before the Sejm?",
+    "tradeRequest": "Let us trade grain and amber in peace.",
+    "outerColor": [
+      220,
+      20,
+      60
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "Golden Liberty",
+    "uniques": [
+      "[+25]% [Production] when constructing [Mounted] units",
+      "[+15]% Strength for [Mounted] units",
+      "[+1 Culture] from every [Pasture]"
+    ],
+    "cities": [
+      "Krakow",
+      "Warsaw",
+      "Gdansk",
+      "Poznan",
+      "Lublin",
+      "Torun",
+      "Wroclaw",
+      "Bydgoszcz",
+      "Sandomierz",
+      "Plock"
+    ]
+  },
+  {
+    "name": "Habsburg Austria",
+    "leaderName": "Maria Theresa",
+    "adjective": "Austrian",
+    "startBias": [
+      "Hills"
+    ],
+    "preferredVictoryType": "Diplomatic",
+    "startIntroPart1": "While others wage bloody wars, the House of Habsburg expands through dynastic marriage and imperial diplomacy.",
+    "startIntroPart2": "Rule the Danube and unite Europe's crowns in Vienna.",
+    "declaringWar": "Vienna has exhausted all diplomatic patience!",
+    "attacked": "The Imperial House shall defend its sacred realms!",
+    "defeated": "The double-headed eagle falls.",
+    "introduction": "Welcome to Vienna, seat of the House of Habsburg.",
+    "neutralHello": "Gruss Gott.",
+    "hateHello": "State your purpose swiftly.",
+    "tradeRequest": "Vienna proposes a dynastic and commercial accord.",
+    "outerColor": [
+      255,
+      204,
+      0
+    ],
+    "innerColor": [
+      20,
+      20,
+      20
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "Bella Gerant Alii",
+    "uniques": [
+      "Resting point for Influence with City-States is increased by [25]",
+      "[-30]% Unhappiness from [Occupied] Cities",
+      "[+15]% [Culture] in all cities"
+    ],
+    "cities": [
+      "Vienna",
+      "Salzburg",
+      "Innsbruck",
+      "Graz",
+      "Linz",
+      "Trieste",
+      "Klagenfurt",
+      "Pressburg",
+      "Brno",
+      "Trent"
+    ]
+  },
+  {
+    "name": "Italian Republics",
+    "leaderName": "Lorenzo de Medici",
+    "adjective": "Italian",
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "From the canals of Venice to the banks of Florence, Italy leads the Renaissance in wealth and art.",
+    "startIntroPart2": "Finance armies with gold and dazzle Europe with masterpieces.",
+    "declaringWar": "The Republics have paid the price for war—and you shall pay the rest!",
+    "attacked": "Our walls and mercenaries will bleed your treasury dry!",
+    "defeated": "The lamp of the Renaissance flickers out.",
+    "introduction": "Greetings from the Serene Italian Republics.",
+    "neutralHello": "Buongiorno.",
+    "hateHello": "Time is gold; do not waste mine.",
+    "tradeRequest": "Our banking houses offer you a lucrative contract.",
+    "outerColor": [
+      0,
+      140,
+      69
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "La Serenissima",
+    "uniques": [
+      "[+30]% [Gold] in all cities",
+      "[-25]% [Gold] cost of purchasing units in cities",
+      "[+2 Culture] in all cities"
+    ],
+    "cities": [
+      "Venice",
+      "Florence",
+      "Genoa",
+      "Milan",
+      "Rome",
+      "Naples",
+      "Bologna",
+      "Pisa",
+      "Turin",
+      "Palermo"
+    ]
+  },
+  {
+    "name": "Sweden",
+    "leaderName": "Gustavus Adolphus",
+    "adjective": "Swedish",
+    "startBias": [
+      "Tundra"
+    ],
+    "preferredVictoryType": "Scientific",
+    "startIntroPart1": "From Viking raiders of the North Sea to Baltic superpower and modern innovator, Sweden punches far above its weight.",
+    "startIntroPart2": "Dominate the Baltic and lead the world in science and social progress.",
+    "declaringWar": "The Lion of the North marches to battle!",
+    "attacked": "Cold steel and northern resolve await your armies!",
+    "defeated": "The Baltic empire crumbles.",
+    "introduction": "Greetings from the Kingdom of Sweden.",
+    "neutralHello": "God dag.",
+    "hateHello": "Speak briefly.",
+    "tradeRequest": "Sweden offers iron, timber, and fair commerce.",
+    "outerColor": [
+      0,
+      106,
+      167
+    ],
+    "innerColor": [
+      254,
+      204,
+      2
+    ],
+    "favoredReligion": "Protestantism",
+    "uniqueName": "Northern Lion",
+    "uniques": [
+      "[+15]% [Science] in all cities",
+      "[+2 Happiness] in all cities",
+      "No movement cost to pillage"
+    ],
+    "cities": [
+      "Stockholm",
+      "Uppsala",
+      "Gothenburg",
+      "Malmo",
+      "Lund",
+      "Kalmar",
+      "Visby",
+      "Oslo",
+      "Copenhagen",
+      "Helsinki"
+    ]
+  },
+  {
+    "name": "Ottoman Empire",
+    "leaderName": "Suleiman the Magnificent",
+    "adjective": "Ottoman",
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Standing astride Europe and Asia, the Sublime Porte commands elite Janissaries and mighty siege cannon.",
+    "startIntroPart2": "Conquer great capitals and rule a vast multi-faith empire.",
+    "declaringWar": "The Janissaries march beneath the crescent banner!",
+    "attacked": "You shall be crushed beneath the hooves of the Sipahi!",
+    "defeated": "The Sublime Porte has fallen.",
+    "introduction": "Welcome to the Sublime Porte of the Ottoman Empire.",
+    "neutralHello": "Selam.",
+    "hateHello": "The Sultan's patience is not infinite.",
+    "tradeRequest": "The Porte offers access to the riches of the East.",
+    "outerColor": [
+      227,
+      10,
+      23
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "favoredReligion": "Islam",
+    "uniqueName": "Millet System",
+    "uniques": [
+      "[+20]% Strength vs [City]",
+      "[-25]% Unhappiness from [Occupied] Cities",
+      "[+15]% [Production] when constructing [Siege] units"
+    ],
+    "cities": [
+      "Constantinople",
+      "Edirne",
+      "Bursa",
+      "Ankara",
+      "Izmir",
+      "Belgrade",
+      "Sarajevo",
+      "Skopje",
+      "Sofia",
+      "Thessaloniki"
+    ]
+  },
+  {
+    "name": "Kingdom of Hungary",
+    "leaderName": "Matthias Corvinus",
+    "adjective": "Hungarian",
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Guardians of the Carpathian Basin and masters of swift light cavalry.",
+    "startIntroPart2": "Defend the Danube frontier and rally the Black Army.",
+    "declaringWar": "Hungarian horsemen ride to war!",
+    "attacked": "You will never breach the Carpathian shield!",
+    "defeated": "Buda has fallen.",
+    "introduction": "Greetings from the Crown of Saint Stephen.",
+    "neutralHello": "Jo napot.",
+    "hateHello": "Speak quickly.",
+    "tradeRequest": "Hungary offers fine wine and horses in trade.",
+    "outerColor": [
+      67,
+      111,
+      77
+    ],
+    "innerColor": [
+      205,
+      42,
+      62
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "Crown of Saint Stephen",
+    "uniques": [
+      "[+1] Movement for all [Mounted] units",
+      "[+15]% Strength when fighting inside own territory",
+      "[+2 Faith] in [Capital]"
+    ],
+    "cities": [
+      "Buda",
+      "Esztergom",
+      "Szeged",
+      "Debrecen",
+      "Pecs",
+      "Gyor",
+      "Kassa",
+      "Kolozsvar",
+      "Temesvar",
+      "Visegrad"
+    ]
+  },
+  {
+    "name": "Byzantine Empire",
+    "leaderName": "Basil II",
+    "adjective": "Byzantine",
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Heirs to Rome and guardians of ancient wisdom behind the Theodosian Walls.",
+    "startIntroPart2": "Burn enemy fleets with Greek Fire and outlast every empire.",
+    "declaringWar": "By the authority of New Rome, we march to war!",
+    "attacked": "The walls of Constantinople have broken greater foes than you!",
+    "defeated": "The City of the World's Desire has fallen.",
+    "introduction": "Welcome to Constantinople, Queen of Cities.",
+    "neutralHello": "Chaire.",
+    "hateHello": "Speak before the Imperial Guard escorts you out.",
+    "tradeRequest": "Constantinople offers silk and gold in exchange for peace.",
+    "outerColor": [
+      102,
+      2,
+      60
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "favoredReligion": "Eastern Orthodoxy",
+    "uniqueName": "Greek Fire and Theodosian Walls",
+    "uniques": [
+      "[+25]% Strength for [Water] units when attacking",
+      "[+25]% [City] Strength",
+      "[+2 Culture] in [Capital]"
+    ],
+    "cities": [
+      "Constantinople",
+      "Nicaea",
+      "Thessaloniki",
+      "Trebizond",
+      "Athens",
+      "Adrianople",
+      "Mystras",
+      "Smyrna",
+      "Dyrrhachium",
+      "Chersonesus"
+    ]
+  },
+  {
+    "name": "Netherlands and Hansa",
+    "leaderName": "William of Orange",
+    "adjective": "Dutch",
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Diplomatic",
+    "startIntroPart1": "United by merchant guilds, free cities, and mastery of maritime commerce.",
+    "startIntroPart2": "Turn ports and exchanges into engines of global wealth.",
+    "declaringWar": "Our fleets blockade your harbors today!",
+    "attacked": "We flooded our lands to stay free—we will drown your armies too!",
+    "defeated": "The ports are silent and the guilds are broken.",
+    "introduction": "Greetings from the United Provinces and the Hanseatic League.",
+    "neutralHello": "Goedendag.",
+    "hateHello": "Make your offer brief.",
+    "tradeRequest": "Our merchant fleet has goods to trade.",
+    "outerColor": [
+      255,
+      102,
+      0
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "favoredReligion": "Protestantism",
+    "uniqueName": "Hanseatic League",
+    "uniques": [
+      "[+35]% [Gold] from [City-State] trade routes",
+      "[+2 Gold] in coastal cities",
+      "[+1] Movement for all [Water] units"
+    ],
+    "cities": [
+      "Amsterdam",
+      "Lubeck",
+      "Hamburg",
+      "Antwerp",
+      "Bruges",
+      "Rotterdam",
+      "Utrecht",
+      "Bremen",
+      "Groningen",
+      "Danzig"
+    ]
+  },
+  {
+    "name": "Tsardom of Muscovy",
+    "leaderName": "Peter the Great",
+    "adjective": "Muscovite",
+    "startBias": [
+      "Tundra"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Stretching across endless forests and harsh winters, an autocratic colossus built on endurance and mass mobilization.",
+    "startIntroPart2": "Let General Winter break your enemies while your factories forge endless steel.",
+    "declaringWar": "Our legions march across the border!",
+    "attacked": "You have marched into the jaws of winter!",
+    "defeated": "The empire collapses under its own weight.",
+    "introduction": "Greetings from Moscow.",
+    "neutralHello": "Zdravstvuyte.",
+    "hateHello": "Speak quickly.",
+    "tradeRequest": "We offer furs and timber for your gold.",
+    "outerColor": [
+      0,
+      102,
+      51
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "favoredReligion": "Eastern Orthodoxy",
+    "uniqueName": "General Winter",
+    "uniques": [
+      "[+20]% Strength when fighting inside own territory",
+      "[+15]% [Production] when constructing [Armored] units",
+      "[+1 Production] from every [Tundra] tile"
+    ],
+    "cities": [
+      "Moscow",
+      "Novgorod",
+      "Smolensk",
+      "Saint Petersburg",
+      "Kazan",
+      "Tver",
+      "Yaroslavl",
+      "Pskov",
+      "Nizhny Novgorod",
+      "Arkhangelsk"
+    ]
+  },
+  {
+    "name": "Grand Duchy of Lithuania",
+    "leaderName": "Vytautas the Great",
+    "adjective": "Lithuanian",
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "From the Baltic forests to the Black Sea coast, the Grand Duchy united diverse peoples through tolerance and swift cavalry.",
+    "startIntroPart2": "Defend the northern woods and expand across Eastern Europe.",
+    "declaringWar": "The Vytis rides forth to battle!",
+    "attacked": "Our forests will swallow your armies whole!",
+    "defeated": "Vilnius falls to the invader.",
+    "introduction": "Greetings from Vilnius, capital of the Grand Duchy of Lithuania.",
+    "neutralHello": "Labas diena.",
+    "hateHello": "Speak swiftly.",
+    "tradeRequest": "Lithuania offers amber and timber in fair trade.",
+    "outerColor": [
+      178,
+      34,
+      52
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "favoredReligion": "Catholicism",
+    "uniqueName": "From Sea to Sea",
+    "uniques": [
+      "[+20]% Strength when fighting in [Forest]",
+      "[+15]% [Production] when constructing [Mounted] units",
+      "[-20]% Unhappiness from [Occupied] Cities"
+    ],
+    "cities": [
+      "Vilnius",
+      "Trakai",
+      "Kaunas",
+      "Hrodna",
+      "Brest",
+      "Polotsk",
+      "Vitebsk",
+      "Minsk",
+      "Klaipeda",
+      "Siauliai"
+    ]
+  },
+  {
+    "name": "Kingdom of Bohemia",
+    "leaderName": "Charles IV",
+    "adjective": "Bohemian",
+    "startBias": [
+      "Hills"
+    ],
+    "preferredVictoryType": "Scientific",
+    "startIntroPart1": "Heart of Central Europe, jewel of the Empire, and crucible of religious reform and industrial ingenuity.",
+    "startIntroPart2": "Turn Prague into Europe's center of learning, fortification, and heavy industry.",
+    "declaringWar": "Bohemia raises the Hussite banner!",
+    "attacked": "Behind our wagon forts, we fear no emperor or king!",
+    "defeated": "Prague falls silent.",
+    "introduction": "Welcome to Golden Prague, heart of Bohemia.",
+    "neutralHello": "Dobry den.",
+    "hateHello": "Speak briefly.",
+    "tradeRequest": "Bohemian artisans offer fine glass and metalwork.",
+    "outerColor": [
+      17,
+      69,
+      126
+    ],
+    "innerColor": [
+      215,
+      20,
+      26
+    ],
+    "favoredReligion": "Protestantism",
+    "uniqueName": "Heart of Europe",
+    "uniques": [
+      "[+20]% [Science] in [Capital]",
+      "[+20]% Strength when defending",
+      "[+15]% [Production] in all cities"
+    ],
+    "cities": [
+      "Prague",
+      "Brno",
+      "Pilsen",
+      "Ostrava",
+      "Kutna Hora",
+      "Ceske Budejovice",
+      "Olomouc",
+      "Liberec",
+      "Hradec Kralove",
+      "Tabor"
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Early Medieval Era",
+    "eraNumber": 0,
+    "researchAgreementCost": 150,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 0,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 0.6,
+    "uniques": [
+      "Embarking allows water traversal"
+    ]
+  },
+  {
+    "name": "High Medieval Era",
+    "eraNumber": 1,
+    "researchAgreementCost": 200,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 25,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 0.75,
+    "uniques": []
+  },
+  {
+    "name": "Late Medieval and Renaissance Era",
+    "eraNumber": 2,
+    "researchAgreementCost": 250,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 2,
+    "startingGold": 50,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 0.9,
+    "uniques": []
+  },
+  {
+    "name": "Early Modern Era",
+    "eraNumber": 3,
+    "researchAgreementCost": 300,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 2,
+    "startingGold": 100,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 1.0,
+    "uniques": []
+  },
+  {
+    "name": "Enlightenment Era",
+    "eraNumber": 4,
+    "researchAgreementCost": 350,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 2,
+    "startingGold": 150,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 1.1,
+    "uniques": []
+  },
+  {
+    "name": "Industrial Era",
+    "eraNumber": 5,
+    "researchAgreementCost": 450,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 3,
+    "startingGold": 250,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 1.25,
+    "uniques": []
+  },
+  {
+    "name": "World Wars Era",
+    "eraNumber": 6,
+    "researchAgreementCost": 600,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 4,
+    "startingGold": 400,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 1.4,
+    "uniques": []
+  },
+  {
+    "name": "Cold War Era",
+    "eraNumber": 7,
+    "researchAgreementCost": 750,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 4,
+    "startingGold": 600,
+    "startingCulture": 0,
+    "cityStateStrengthMultiplier": 1.5,
+    "uniques": []
+  }
+]

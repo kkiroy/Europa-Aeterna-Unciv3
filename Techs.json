@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Feudalism",
+    "era": "Early Medieval Era",
+    "cost": 40,
+    "row": 1,
+    "column": 1,
+    "prerequisites": [],
+    "uniques": [
+      "Enables embarkation for land units"
+    ]
+  },
+  {
+    "name": "Christianization",
+    "era": "Early Medieval Era",
+    "cost": 40,
+    "row": 2,
+    "column": 1,
+    "prerequisites": [],
+    "uniques": []
+  },
+  {
+    "name": "Early Seafaring",
+    "era": "Early Medieval Era",
+    "cost": 45,
+    "row": 3,
+    "column": 1,
+    "prerequisites": [],
+    "uniques": []
+  },
+  {
+    "name": "Iron Working",
+    "era": "Early Medieval Era",
+    "cost": 55,
+    "row": 1,
+    "column": 2,
+    "prerequisites": [
+      "Feudalism"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Monastic Scriptoria",
+    "era": "Early Medieval Era",
+    "cost": 55,
+    "row": 2,
+    "column": 2,
+    "prerequisites": [
+      "Christianization"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Varangian Trade Routes",
+    "era": "Early Medieval Era",
+    "cost": 60,
+    "row": 3,
+    "column": 2,
+    "prerequisites": [
+      "Early Seafaring",
+      "Feudalism"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Chivalry and Crusades",
+    "era": "High Medieval Era",
+    "cost": 90,
+    "row": 1,
+    "column": 3,
+    "prerequisites": [
+      "Iron Working"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Craft Guilds",
+    "era": "High Medieval Era",
+    "cost": 90,
+    "row": 2,
+    "column": 3,
+    "prerequisites": [
+      "Monastic Scriptoria",
+      "Iron Working"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Hanseatic Commerce",
+    "era": "High Medieval Era",
+    "cost": 95,
+    "row": 3,
+    "column": 3,
+    "prerequisites": [
+      "Varangian Trade Routes"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Crossbow Tactics",
+    "era": "High Medieval Era",
+    "cost": 120,
+    "row": 1,
+    "column": 4,
+    "prerequisites": [
+      "Chivalry and Crusades"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Gothic Architecture",
+    "era": "High Medieval Era",
+    "cost": 120,
+    "row": 2,
+    "column": 4,
+    "prerequisites": [
+      "Craft Guilds"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Medieval Universities",
+    "era": "High Medieval Era",
+    "cost": 130,
+    "row": 3,
+    "column": 4,
+    "prerequisites": [
+      "Craft Guilds",
+      "Hanseatic Commerce"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Gunpowder",
+    "era": "Late Medieval and Renaissance Era",
+    "cost": 180,
+    "row": 1,
+    "column": 5,
+    "prerequisites": [
+      "Crossbow Tactics"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Printing Press",
+    "era": "Late Medieval and Renaissance Era",
+    "cost": 180,
+    "row": 2,
+    "column": 5,
+    "prerequisites": [
+      "Gothic Architecture",
+      "Medieval Universities"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Ocean Navigation",
+    "era": "Late Medieval and Renaissance Era",
+    "cost": 190,
+    "row": 3,
+    "column": 5,
+    "prerequisites": [
+      "Hanseatic Commerce"
+    ],
+    "uniques": [
+      "Enables ocean traversal"
+    ]
+  },
+  {
+    "name": "Bombard Artillery",
+    "era": "Late Medieval and Renaissance Era",
+    "cost": 230,
+    "row": 1,
+    "column": 6,
+    "prerequisites": [
+      "Gunpowder"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Renaissance Humanism",
+    "era": "Late Medieval and Renaissance Era",
+    "cost": 230,
+    "row": 2,
+    "column": 6,
+    "prerequisites": [
+      "Printing Press"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Double-Entry Banking",
+    "era": "Late Medieval and Renaissance Era",
+    "cost": 240,
+    "row": 3,
+    "column": 6,
+    "prerequisites": [
+      "Ocean Navigation",
+      "Printing Press"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Pike and Shot",
+    "era": "Early Modern Era",
+    "cost": 320,
+    "row": 1,
+    "column": 7,
+    "prerequisites": [
+      "Bombard Artillery"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Reformation",
+    "era": "Early Modern Era",
+    "cost": 320,
+    "row": 2,
+    "column": 7,
+    "prerequisites": [
+      "Renaissance Humanism"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Mercantilism",
+    "era": "Early Modern Era",
+    "cost": 340,
+    "row": 3,
+    "column": 7,
+    "prerequisites": [
+      "Double-Entry Banking"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Bastion Fortifications",
+    "era": "Early Modern Era",
+    "cost": 400,
+    "row": 1,
+    "column": 8,
+    "prerequisites": [
+      "Pike and Shot"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Westphalian Diplomacy",
+    "era": "Early Modern Era",
+    "cost": 400,
+    "row": 2,
+    "column": 8,
+    "prerequisites": [
+      "Reformation"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Chartered Companies",
+    "era": "Early Modern Era",
+    "cost": 420,
+    "row": 3,
+    "column": 8,
+    "prerequisites": [
+      "Mercantilism"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Linear Infantry",
+    "era": "Enlightenment Era",
+    "cost": 540,
+    "row": 1,
+    "column": 9,
+    "prerequisites": [
+      "Bastion Fortifications"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Enlightenment Philosophy",
+    "era": "Enlightenment Era",
+    "cost": 540,
+    "row": 2,
+    "column": 9,
+    "prerequisites": [
+      "Westphalian Diplomacy"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Manufactories",
+    "era": "Enlightenment Era",
+    "cost": 560,
+    "row": 3,
+    "column": 9,
+    "prerequisites": [
+      "Chartered Companies"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Mobile Field Artillery",
+    "era": "Enlightenment Era",
+    "cost": 660,
+    "row": 1,
+    "column": 10,
+    "prerequisites": [
+      "Linear Infantry"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Constitutional Law",
+    "era": "Enlightenment Era",
+    "cost": 660,
+    "row": 2,
+    "column": 10,
+    "prerequisites": [
+      "Enlightenment Philosophy"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Stock Exchanges",
+    "era": "Enlightenment Era",
+    "cost": 680,
+    "row": 3,
+    "column": 10,
+    "prerequisites": [
+      "Manufactories"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Rifled Firearms",
+    "era": "Industrial Era",
+    "cost": 850,
+    "row": 1,
+    "column": 11,
+    "prerequisites": [
+      "Mobile Field Artillery"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Nationalism",
+    "era": "Industrial Era",
+    "cost": 850,
+    "row": 2,
+    "column": 11,
+    "prerequisites": [
+      "Constitutional Law"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Steam Engine",
+    "era": "Industrial Era",
+    "cost": 880,
+    "row": 3,
+    "column": 11,
+    "prerequisites": [
+      "Stock Exchanges"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Ironclad Fleets",
+    "era": "Industrial Era",
+    "cost": 1050,
+    "row": 1,
+    "column": 12,
+    "prerequisites": [
+      "Rifled Firearms",
+      "Steam Engine"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Realpolitik",
+    "era": "Industrial Era",
+    "cost": 1050,
+    "row": 2,
+    "column": 12,
+    "prerequisites": [
+      "Nationalism"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Railways",
+    "era": "Industrial Era",
+    "cost": 1100,
+    "row": 3,
+    "column": 12,
+    "prerequisites": [
+      "Steam Engine"
+    ],
+    "uniques": [
+      "[+1 Production] from every [Mine]",
+      "[+1 Production] from every [Coal Colliery]"
+    ]
+  },
+  {
+    "name": "Trench Warfare",
+    "era": "World Wars Era",
+    "cost": 1400,
+    "row": 1,
+    "column": 13,
+    "prerequisites": [
+      "Ironclad Fleets"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Mass Media and Radio",
+    "era": "World Wars Era",
+    "cost": 1400,
+    "row": 2,
+    "column": 13,
+    "prerequisites": [
+      "Realpolitik"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Combustion Engine",
+    "era": "World Wars Era",
+    "cost": 1450,
+    "row": 3,
+    "column": 13,
+    "prerequisites": [
+      "Railways"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Armored Warfare",
+    "era": "World Wars Era",
+    "cost": 1750,
+    "row": 1,
+    "column": 14,
+    "prerequisites": [
+      "Trench Warfare",
+      "Combustion Engine"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Military Aviation",
+    "era": "World Wars Era",
+    "cost": 1750,
+    "row": 2,
+    "column": 14,
+    "prerequisites": [
+      "Mass Media and Radio",
+      "Combustion Engine"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Industrial Chemistry",
+    "era": "World Wars Era",
+    "cost": 1800,
+    "row": 3,
+    "column": 14,
+    "prerequisites": [
+      "Combustion Engine"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Nuclear Physics",
+    "era": "Cold War Era",
+    "cost": 2200,
+    "row": 1,
+    "column": 15,
+    "prerequisites": [
+      "Armored Warfare",
+      "Industrial Chemistry"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "United Nations",
+    "era": "Cold War Era",
+    "cost": 2200,
+    "row": 2,
+    "column": 15,
+    "prerequisites": [
+      "Mass Media and Radio"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Automation and Electronics",
+    "era": "Cold War Era",
+    "cost": 2250,
+    "row": 3,
+    "column": 15,
+    "prerequisites": [
+      "Industrial Chemistry"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Strategic Rocketry",
+    "era": "Cold War Era",
+    "cost": 2700,
+    "row": 1,
+    "column": 16,
+    "prerequisites": [
+      "Nuclear Physics",
+      "Military Aviation"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "European Common Market",
+    "era": "Cold War Era",
+    "cost": 2700,
+    "row": 2,
+    "column": 16,
+    "prerequisites": [
+      "United Nations",
+      "Automation and Electronics"
+    ],
+    "uniques": []
+  },
+  {
+    "name": "Information Age",
+    "era": "Cold War Era",
+    "cost": 2800,
+    "row": 3,
+    "column": 16,
+    "prerequisites": [
+      "Automation and Electronics"
+    ],
+    "uniques": []
+  }
+]

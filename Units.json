@@ -1,0 +1,572 @@
+[
+  {
+    "name": "Levy Spearmen",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 11,
+    "cost": 45,
+    "requiredTech": "Feudalism",
+    "upgradesTo": "Men-at-Arms",
+    "uniques": [
+      "[+50]% Strength vs [Mounted]"
+    ]
+  },
+  {
+    "name": "Men-at-Arms",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 16,
+    "cost": 80,
+    "requiredTech": "Iron Working",
+    "requiredResource": "Iron",
+    "upgradesTo": "Pike Tercios",
+    "uniques": []
+  },
+  {
+    "name": "Pike Tercios",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 24,
+    "cost": 140,
+    "requiredTech": "Pike and Shot",
+    "requiredResource": "Saltpeter",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "[+25]% Strength vs [Mounted]"
+    ]
+  },
+  {
+    "name": "Line Infantry",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 32,
+    "cost": 210,
+    "requiredTech": "Linear Infantry",
+    "requiredResource": "Saltpeter",
+    "upgradesTo": "Rifle Corps",
+    "uniques": []
+  },
+  {
+    "name": "Rifle Corps",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 42,
+    "cost": 290,
+    "requiredTech": "Rifled Firearms",
+    "upgradesTo": "Trench Infantry",
+    "uniques": []
+  },
+  {
+    "name": "Trench Infantry",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 55,
+    "cost": 370,
+    "requiredTech": "Trench Warfare",
+    "upgradesTo": "Mechanized Infantry",
+    "uniques": [
+      "[+25]% Strength when defending"
+    ]
+  },
+  {
+    "name": "Mechanized Infantry",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "strength": 75,
+    "cost": 480,
+    "requiredTech": "Automation and Electronics",
+    "requiredResource": "Oil",
+    "uniques": []
+  },
+  {
+    "name": "Feudal Knights",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 20,
+    "cost": 110,
+    "requiredTech": "Chivalry and Crusades",
+    "requiredResource": "Horses",
+    "upgradesTo": "Cuirassiers",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Cuirassiers",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 34,
+    "cost": 220,
+    "requiredTech": "Linear Infantry",
+    "requiredResource": "Horses",
+    "upgradesTo": "Battle Tank",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Battle Tank",
+    "unitType": "Armored",
+    "movement": 4,
+    "strength": 70,
+    "cost": 450,
+    "requiredTech": "Armored Warfare",
+    "requiredResource": "Oil",
+    "upgradesTo": "Main Battle Tank",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Main Battle Tank",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 95,
+    "cost": 580,
+    "requiredTech": "Automation and Electronics",
+    "requiredResource": "Oil",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Crossbowmen",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 13,
+    "rangedStrength": 18,
+    "range": 2,
+    "cost": 115,
+    "requiredTech": "Crossbow Tactics",
+    "upgradesTo": "Field Cannons",
+    "uniques": []
+  },
+  {
+    "name": "Bombard",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 14,
+    "rangedStrength": 24,
+    "range": 2,
+    "cost": 150,
+    "requiredTech": "Bombard Artillery",
+    "requiredResource": "Saltpeter",
+    "upgradesTo": "Field Cannons",
+    "uniques": [
+      "[+150]% Strength vs [City]",
+      "Must set up to ranged attack"
+    ]
+  },
+  {
+    "name": "Field Cannons",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 22,
+    "rangedStrength": 36,
+    "range": 2,
+    "cost": 250,
+    "requiredTech": "Mobile Field Artillery",
+    "requiredResource": "Saltpeter",
+    "upgradesTo": "Howitzer Battery",
+    "uniques": [
+      "[+150]% Strength vs [City]",
+      "Must set up to ranged attack"
+    ]
+  },
+  {
+    "name": "Howitzer Battery",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 35,
+    "rangedStrength": 58,
+    "range": 3,
+    "cost": 400,
+    "requiredTech": "Trench Warfare",
+    "upgradesTo": "Rocket Artillery",
+    "uniques": [
+      "[+150]% Strength vs [City]",
+      "Must set up to ranged attack"
+    ]
+  },
+  {
+    "name": "Rocket Artillery",
+    "unitType": "Siege",
+    "movement": 3,
+    "strength": 50,
+    "rangedStrength": 80,
+    "range": 3,
+    "cost": 540,
+    "requiredTech": "Strategic Rocketry",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+150]% Strength vs [City]"
+    ]
+  },
+  {
+    "name": "Cog Galley",
+    "unitType": "Melee Water",
+    "movement": 4,
+    "strength": 14,
+    "cost": 70,
+    "requiredTech": "Early Seafaring",
+    "upgradesTo": "Galleon",
+    "uniques": [
+      "Cannot enter deep ocean tiles"
+    ]
+  },
+  {
+    "name": "Galleon",
+    "unitType": "Ranged Water",
+    "movement": 5,
+    "strength": 22,
+    "rangedStrength": 28,
+    "range": 2,
+    "cost": 170,
+    "requiredTech": "Ocean Navigation",
+    "requiredResource": "Shipbuilding Timber",
+    "upgradesTo": "Ironclad Battleship",
+    "uniques": []
+  },
+  {
+    "name": "Ironclad Battleship",
+    "unitType": "Ranged Water",
+    "movement": 5,
+    "strength": 45,
+    "rangedStrength": 55,
+    "range": 2,
+    "cost": 360,
+    "requiredTech": "Ironclad Fleets",
+    "requiredResource": "Coal",
+    "upgradesTo": "Dreadnought Battleship",
+    "uniques": []
+  },
+  {
+    "name": "Dreadnought Battleship",
+    "unitType": "Ranged Water",
+    "movement": 6,
+    "strength": 65,
+    "rangedStrength": 75,
+    "range": 3,
+    "cost": 500,
+    "requiredTech": "Trench Warfare",
+    "requiredResource": "Oil",
+    "uniques": []
+  },
+  {
+    "name": "Diplomatic Envoy",
+    "unitType": "Civilian",
+    "movement": 4,
+    "cost": 110,
+    "requiredTech": "Westphalian Diplomacy",
+    "uniques": [
+      "Can conduct trade missions with City-States",
+      "Cannot be captured"
+    ]
+  },
+  {
+    "name": "Rus Druzhinnik",
+    "replaces": "Men-at-Arms",
+    "uniqueTo": "Kyivan Rus",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 18,
+    "cost": 75,
+    "requiredTech": "Iron Working",
+    "upgradesTo": "Pike Tercios",
+    "uniques": [
+      "Can attack across rivers without penalty",
+      "[+15]% Strength when fighting in [Open] terrain"
+    ]
+  },
+  {
+    "name": "Zaporozhian Cossack",
+    "replaces": "Pike Tercios",
+    "uniqueTo": "Kyivan Rus",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "strength": 27,
+    "cost": 135,
+    "requiredTech": "Pike and Shot",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "[+25]% Strength when fighting in [Open] terrain",
+      "Can move after attacking"
+    ]
+  },
+  {
+    "name": "Charlemagne Paladin",
+    "replaces": "Feudal Knights",
+    "uniqueTo": "France",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 23,
+    "cost": 110,
+    "requiredTech": "Chivalry and Crusades",
+    "requiredResource": "Horses",
+    "upgradesTo": "Cuirassiers",
+    "uniques": [
+      "Can move after attacking",
+      "[+15]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Grande Armee Fusilier",
+    "replaces": "Line Infantry",
+    "uniqueTo": "France",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "strength": 36,
+    "cost": 210,
+    "requiredTech": "Linear Infantry",
+    "upgradesTo": "Rifle Corps",
+    "uniques": [
+      "[+15]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Landsknecht",
+    "replaces": "Pike Tercios",
+    "uniqueTo": "Holy Roman Empire",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 25,
+    "cost": 105,
+    "requiredTech": "Pike and Shot",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "[+50]% Strength vs [Mounted]",
+      "No movement cost to pillage"
+    ]
+  },
+  {
+    "name": "Panzer Division",
+    "replaces": "Battle Tank",
+    "uniqueTo": "Holy Roman Empire",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 76,
+    "cost": 450,
+    "requiredTech": "Armored Warfare",
+    "requiredResource": "Oil",
+    "upgradesTo": "Main Battle Tank",
+    "uniques": [
+      "Can move after attacking",
+      "[+1] Movement"
+    ]
+  },
+  {
+    "name": "English Longbowman",
+    "replaces": "Crossbowmen",
+    "uniqueTo": "Great Britain",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 14,
+    "rangedStrength": 20,
+    "range": 3,
+    "cost": 115,
+    "requiredTech": "Crossbow Tactics",
+    "upgradesTo": "Field Cannons",
+    "uniques": [
+      "[+1] Range"
+    ]
+  },
+  {
+    "name": "Royal Dreadnought",
+    "replaces": "Dreadnought Battleship",
+    "uniqueTo": "Great Britain",
+    "unitType": "Ranged Water",
+    "movement": 6,
+    "strength": 72,
+    "rangedStrength": 82,
+    "range": 3,
+    "cost": 490,
+    "requiredTech": "Trench Warfare",
+    "requiredResource": "Oil",
+    "uniques": [
+      "[+20]% Strength vs [Water] units"
+    ]
+  },
+  {
+    "name": "Spanish Tercio",
+    "replaces": "Pike Tercios",
+    "uniqueTo": "Spain",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 28,
+    "cost": 140,
+    "requiredTech": "Pike and Shot",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "[+30]% Strength when defending",
+      "[+50]% Strength vs [Mounted]"
+    ]
+  },
+  {
+    "name": "Winged Hussar",
+    "replaces": "Cuirassiers",
+    "uniqueTo": "Polish-Lithuanian Commonwealth",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 39,
+    "cost": 215,
+    "requiredTech": "Linear Infantry",
+    "requiredResource": "Horses",
+    "upgradesTo": "Battle Tank",
+    "uniques": [
+      "Can move after attacking",
+      "[+25]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Tyrolean Jager",
+    "replaces": "Rifle Corps",
+    "uniqueTo": "Habsburg Austria",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 45,
+    "cost": 285,
+    "requiredTech": "Rifled Firearms",
+    "upgradesTo": "Trench Infantry",
+    "uniques": [
+      "[+25]% Strength when fighting in [Hill]",
+      "Double movement in [Hill]"
+    ]
+  },
+  {
+    "name": "Condottieri Mercenary",
+    "replaces": "Men-at-Arms",
+    "uniqueTo": "Italian Republics",
+    "unitType": "Melee",
+    "movement": 3,
+    "strength": 18,
+    "cost": 75,
+    "requiredTech": "Iron Working",
+    "upgradesTo": "Pike Tercios",
+    "uniques": [
+      "Can move after attacking"
+    ]
+  },
+  {
+    "name": "Carolean Infantry",
+    "replaces": "Line Infantry",
+    "uniqueTo": "Sweden",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 35,
+    "cost": 210,
+    "requiredTech": "Linear Infantry",
+    "upgradesTo": "Rifle Corps",
+    "uniques": [
+      "[+20]% Strength when attacking",
+      "Heals [10] HP when killing a unit"
+    ]
+  },
+  {
+    "name": "Janissary Corps",
+    "replaces": "Pike Tercios",
+    "uniqueTo": "Ottoman Empire",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 27,
+    "cost": 140,
+    "requiredTech": "Pike and Shot",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "Heals [25] HP when killing a unit",
+      "[+20]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Black Army Mercenary",
+    "replaces": "Men-at-Arms",
+    "uniqueTo": "Kingdom of Hungary",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 19,
+    "cost": 80,
+    "requiredTech": "Iron Working",
+    "upgradesTo": "Pike Tercios",
+    "uniques": [
+      "[+15]% Strength when fighting in [Open] terrain"
+    ]
+  },
+  {
+    "name": "Byzantine Cataphract",
+    "replaces": "Feudal Knights",
+    "uniqueTo": "Byzantine Empire",
+    "unitType": "Mounted",
+    "movement": 3,
+    "strength": 23,
+    "cost": 110,
+    "requiredTech": "Chivalry and Crusades",
+    "requiredResource": "Horses",
+    "upgradesTo": "Cuirassiers",
+    "uniques": [
+      "[+25]% Strength when defending"
+    ]
+  },
+  {
+    "name": "Hanseatic Cog",
+    "replaces": "Cog Galley",
+    "uniqueTo": "Netherlands and Hansa",
+    "unitType": "Melee Water",
+    "movement": 5,
+    "strength": 17,
+    "cost": 65,
+    "requiredTech": "Early Seafaring",
+    "upgradesTo": "Galleon",
+    "uniques": [
+      "[+1] Movement"
+    ]
+  },
+  {
+    "name": "T-34 Tank Brigade",
+    "replaces": "Battle Tank",
+    "uniqueTo": "Tsardom of Muscovy",
+    "unitType": "Armored",
+    "movement": 4,
+    "strength": 71,
+    "cost": 380,
+    "requiredTech": "Armored Warfare",
+    "requiredResource": "Oil",
+    "upgradesTo": "Main Battle Tank",
+    "uniques": [
+      "Can move after attacking"
+    ]
+  },
+  {
+    "name": "Lithuanian Vytis Cavalry",
+    "replaces": "Feudal Knights",
+    "uniqueTo": "Grand Duchy of Lithuania",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 22,
+    "cost": 105,
+    "requiredTech": "Chivalry and Crusades",
+    "requiredResource": "Horses",
+    "upgradesTo": "Cuirassiers",
+    "uniques": [
+      "[+20]% Strength when fighting in [Forest]"
+    ]
+  },
+  {
+    "name": "Hussite War Wagon",
+    "replaces": "Bombard",
+    "uniqueTo": "Kingdom of Bohemia",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 20,
+    "rangedStrength": 26,
+    "range": 2,
+    "cost": 145,
+    "requiredTech": "Bombard Artillery",
+    "upgradesTo": "Field Cannons",
+    "uniques": [
+      "[+35]% Strength when defending"
+    ]
+  }
+]

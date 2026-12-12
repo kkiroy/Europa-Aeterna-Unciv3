@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Feudal Manor",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "food": 1,
+    "gold": 1,
+    "turnsToBuild": 6,
+    "techRequired": "Feudalism",
+    "uniques": [
+      "Can also be built on tiles adjacent to fresh water"
+    ]
+  },
+  {
+    "name": "Trade Fair",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hills"
+    ],
+    "gold": 2,
+    "culture": 1,
+    "turnsToBuild": 7,
+    "techRequired": "Hanseatic Commerce",
+    "uniques": [
+      "Cannot be built on [Trade Fair] tiles"
+    ]
+  },
+  {
+    "name": "Iron Mine",
+    "terrainsCanBeBuiltOn": [
+      "Hills",
+      "Grassland",
+      "Plains",
+      "Tundra"
+    ],
+    "production": 2,
+    "turnsToBuild": 6,
+    "techRequired": "Iron Working",
+    "uniques": []
+  },
+  {
+    "name": "Saltpeter Pit",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Desert",
+      "Hills"
+    ],
+    "production": 1,
+    "gold": 1,
+    "turnsToBuild": 7,
+    "techRequired": "Gunpowder",
+    "uniques": []
+  },
+  {
+    "name": "Naval Timber Yard",
+    "terrainsCanBeBuiltOn": [
+      "Forest",
+      "Taiga"
+    ],
+    "production": 2,
+    "gold": 1,
+    "turnsToBuild": 7,
+    "techRequired": "Ocean Navigation",
+    "uniques": []
+  },
+  {
+    "name": "Coal Colliery",
+    "terrainsCanBeBuiltOn": [
+      "Hills",
+      "Plains",
+      "Grassland"
+    ],
+    "production": 3,
+    "turnsToBuild": 8,
+    "techRequired": "Steam Engine",
+    "uniques": []
+  },
+  {
+    "name": "Bastion Fortress",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hills",
+      "Tundra",
+      "Desert"
+    ],
+    "turnsToBuild": 8,
+    "techRequired": "Bastion Fortifications",
+    "uniques": [
+      "Gives a [65]% defensive bonus",
+      "Can be built outside your borders"
+    ]
+  }
+]

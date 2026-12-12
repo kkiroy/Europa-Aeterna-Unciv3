@@ -1,0 +1,291 @@
+[
+  {
+    "name": "Iron",
+    "resourceType": "Strategic",
+    "revealedBy": "Iron Working",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Hills",
+      "Grassland",
+      "Plains",
+      "Tundra"
+    ],
+    "improvementStats": {
+      "Mine": {
+        "production": 1
+      },
+      "Iron Mine": {
+        "production": 2
+      }
+    }
+  },
+  {
+    "name": "Horses",
+    "resourceType": "Strategic",
+    "revealedBy": "Feudalism",
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvementStats": {
+      "Pasture": {
+        "production": 1,
+        "gold": 1
+      },
+      "Feudal Manor": {
+        "production": 1,
+        "gold": 1
+      }
+    }
+  },
+  {
+    "name": "Saltpeter",
+    "resourceType": "Strategic",
+    "revealedBy": "Gunpowder",
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert",
+      "Hills"
+    ],
+    "improvementStats": {
+      "Mine": {
+        "production": 1,
+        "gold": 1
+      },
+      "Saltpeter Pit": {
+        "production": 2,
+        "gold": 1
+      }
+    }
+  },
+  {
+    "name": "Shipbuilding Timber",
+    "resourceType": "Strategic",
+    "revealedBy": "Ocean Navigation",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Taiga"
+    ],
+    "improvementStats": {
+      "Lumber mill": {
+        "production": 1,
+        "gold": 1
+      },
+      "Naval Timber Yard": {
+        "production": 2,
+        "gold": 1
+      }
+    }
+  },
+  {
+    "name": "Coal",
+    "resourceType": "Strategic",
+    "revealedBy": "Steam Engine",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Hills",
+      "Plains",
+      "Grassland"
+    ],
+    "improvementStats": {
+      "Mine": {
+        "production": 2
+      },
+      "Coal Colliery": {
+        "production": 3
+      }
+    }
+  },
+  {
+    "name": "Oil",
+    "resourceType": "Strategic",
+    "revealedBy": "Combustion Engine",
+    "production": 1,
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert",
+      "Tundra",
+      "Coast"
+    ],
+    "improvementStats": {
+      "Oil well": {
+        "production": 2,
+        "gold": 1
+      },
+      "Offshore platform": {
+        "production": 2,
+        "gold": 2
+      }
+    }
+  },
+  {
+    "name": "Aluminum",
+    "resourceType": "Strategic",
+    "revealedBy": "Industrial Chemistry",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Hills",
+      "Plains"
+    ],
+    "improvementStats": {
+      "Mine": {
+        "production": 2
+      }
+    }
+  },
+  {
+    "name": "Uranium",
+    "resourceType": "Strategic",
+    "revealedBy": "Nuclear Physics",
+    "science": 1,
+    "terrainsCanBeFoundOn": [
+      "Hills",
+      "Plains",
+      "Tundra"
+    ],
+    "improvementStats": {
+      "Mine": {
+        "production": 2,
+        "science": 1
+      }
+    }
+  },
+  {
+    "name": "Chernozem Wheat",
+    "resourceType": "Bonus",
+    "food": 1,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvementStats": {
+      "Farm": {
+        "food": 1
+      },
+      "Feudal Manor": {
+        "food": 2
+      }
+    }
+  },
+  {
+    "name": "Furs and Honey",
+    "resourceType": "Luxury",
+    "gold": 1,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Taiga",
+      "Tundra"
+    ],
+    "improvementStats": {
+      "Camp": {
+        "gold": 2
+      }
+    }
+  },
+  {
+    "name": "Salt and Herring",
+    "resourceType": "Luxury",
+    "food": 1,
+    "gold": 1,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Coast",
+      "Hills"
+    ],
+    "improvementStats": {
+      "Fishing Boats": {
+        "food": 1,
+        "gold": 1
+      },
+      "Mine": {
+        "gold": 2
+      }
+    }
+  },
+  {
+    "name": "Fine Wool and Cloth",
+    "resourceType": "Luxury",
+    "gold": 2,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains",
+      "Hills"
+    ],
+    "improvementStats": {
+      "Pasture": {
+        "gold": 2
+      }
+    }
+  },
+  {
+    "name": "Wine and Silk",
+    "resourceType": "Luxury",
+    "gold": 2,
+    "culture": 1,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland",
+      "Hills"
+    ],
+    "improvementStats": {
+      "Plantation": {
+        "gold": 2,
+        "culture": 1
+      }
+    }
+  },
+  {
+    "name": "New World Silver and Gold",
+    "resourceType": "Luxury",
+    "gold": 3,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Hills",
+      "Desert",
+      "Plains"
+    ],
+    "improvementStats": {
+      "Mine": {
+        "gold": 3
+      }
+    }
+  },
+  {
+    "name": "Spices and Tea",
+    "resourceType": "Luxury",
+    "gold": 2,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland",
+      "Plains"
+    ],
+    "improvementStats": {
+      "Plantation": {
+        "gold": 2
+      }
+    }
+  },
+  {
+    "name": "Cotton and Tobacco",
+    "resourceType": "Luxury",
+    "gold": 2,
+    "happiness": 4,
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvementStats": {
+      "Plantation": {
+        "gold": 2
+      }
+    }
+  }
+]

@@ -1,0 +1,483 @@
+[
+  {
+    "name": "Feudal Order",
+    "era": "Early Medieval Era",
+    "priorPolicy": null,
+    "uniques": [
+      "[+1 Production] in all cities",
+      "[+15]% [Production] when constructing [Melee] units"
+    ],
+    "policies": [
+      {
+        "name": "Vassal Oaths",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+2 Gold] in [Capital]"
+        ]
+      },
+      {
+        "name": "Manorial Serfdom",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+1 Food] from every [Feudal Manor]"
+        ]
+      },
+      {
+        "name": "Knightly Chivalry",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Vassal Oaths"
+        ],
+        "uniques": [
+          "[+15]% [Production] when constructing [Mounted] units"
+        ]
+      },
+      {
+        "name": "Feudal Levy",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Manorial Serfdom"
+        ],
+        "uniques": [
+          "[-15]% [Gold] cost of upgrading units"
+        ]
+      },
+      {
+        "name": "Feudal Order Finisher",
+        "uniques": [
+          "[+1 Happiness] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mercantilism",
+    "era": "Early Modern Era",
+    "uniques": [
+      "[+2 Gold] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Trade Monopolies",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+25]% [Gold] from [City-State] trade routes"
+        ]
+      },
+      {
+        "name": "Protectionist Tariffs",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+15]% [Gold] in [Capital]"
+        ]
+      },
+      {
+        "name": "Colonial Charters",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Trade Monopolies"
+        ],
+        "uniques": [
+          "[+2 Gold] from every [Colonial Trading Post]"
+        ]
+      },
+      {
+        "name": "Bullionism",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Protectionist Tariffs"
+        ],
+        "uniques": [
+          "[+1 Gold] from every [Mine]"
+        ]
+      },
+      {
+        "name": "Mercantilism Finisher",
+        "uniques": [
+          "[+20]% [Gold] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Absolutism",
+    "era": "Early Modern Era",
+    "uniques": [
+      "[-15]% Unhappiness from [Population] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Divine Right of Kings",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+3 Culture] in [Capital]"
+        ]
+      },
+      {
+        "name": "Centralized Bureaucracy",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+10]% [Production] in all cities"
+        ]
+      },
+      {
+        "name": "Standing Royal Army",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Divine Right of Kings"
+        ],
+        "uniques": [
+          "[+15]% Strength for all units when attacking"
+        ]
+      },
+      {
+        "name": "Royal Intendants",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Centralized Bureaucracy"
+        ],
+        "uniques": [
+          "[-20]% Unhappiness from [Occupied] Cities"
+        ]
+      },
+      {
+        "name": "Absolutism Finisher",
+        "uniques": [
+          "[+15]% [Culture] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Enlightenment",
+    "era": "Enlightenment Era",
+    "uniques": [
+      "[+10]% [Science] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Encyclopedism",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+2 Science] in all cities"
+        ]
+      },
+      {
+        "name": "Separation of Powers",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+1 Happiness] in all cities"
+        ]
+      },
+      {
+        "name": "Enlightened Despotism",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Encyclopedism"
+        ],
+        "uniques": [
+          "[+15]% [Production] when constructing [Building]s"
+        ]
+      },
+      {
+        "name": "Public Education",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Separation of Powers"
+        ],
+        "uniques": [
+          "[+15]% [Science] in [Capital]"
+        ]
+      },
+      {
+        "name": "Enlightenment Finisher",
+        "uniques": [
+          "[+20]% [Science] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Nationalism",
+    "era": "Industrial Era",
+    "uniques": [
+      "[+15]% Strength when fighting inside own territory"
+    ],
+    "policies": [
+      {
+        "name": "National Awakening",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+2 Culture] in all cities"
+        ]
+      },
+      {
+        "name": "Universal Conscription",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+20]% [Production] when constructing [Gunpowder] units"
+        ]
+      },
+      {
+        "name": "Patriotic Mobilization",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "National Awakening"
+        ],
+        "uniques": [
+          "[+15]% Strength when fighting at full health"
+        ]
+      },
+      {
+        "name": "National Railways",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Universal Conscription"
+        ],
+        "uniques": [
+          "[+2 Production] from every [Railway Hub]"
+        ]
+      },
+      {
+        "name": "Nationalism Finisher",
+        "uniques": [
+          "[+2 Happiness] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Liberalism",
+    "era": "Industrial Era",
+    "uniques": [
+      "[+15]% [Gold] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Free Trade",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+3 Gold] from every [European Stock Exchange]"
+        ]
+      },
+      {
+        "name": "Constitutional Rights",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+2 Happiness] in all cities"
+        ]
+      },
+      {
+        "name": "Parliamentarism",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Free Trade"
+        ],
+        "uniques": [
+          "Resting point for Influence with City-States is increased by [15]"
+        ]
+      },
+      {
+        "name": "Free Press",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Constitutional Rights"
+        ],
+        "uniques": [
+          "[+15]% [Science] in all cities"
+        ]
+      },
+      {
+        "name": "Liberalism Finisher",
+        "uniques": [
+          "[+25]% [Gold] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Socialism",
+    "era": "Industrial Era",
+    "uniques": [
+      "[+2 Production] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Planned Industrialization",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+25]% [Production] in all cities"
+        ]
+      },
+      {
+        "name": "Workers Councils",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+2 Happiness] in all cities"
+        ]
+      },
+      {
+        "name": "Five-Year Plans",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Planned Industrialization"
+        ],
+        "uniques": [
+          "[+3 Production] from every [Heavy Industrial Factory]"
+        ]
+      },
+      {
+        "name": "Universal Healthcare",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Workers Councils"
+        ],
+        "uniques": [
+          "[+15]% [Food] in all cities"
+        ]
+      },
+      {
+        "name": "Socialism Finisher",
+        "uniques": [
+          "[+25]% [Production] when constructing [Armored] units"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Authoritarianism",
+    "era": "World Wars Era",
+    "uniques": [
+      "[+20]% Strength for all units when attacking"
+    ],
+    "policies": [
+      {
+        "name": "Total War Economy",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+25]% [Production] when constructing [Military] units"
+        ]
+      },
+      {
+        "name": "State Propaganda",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+3 Culture] from every [National Radio Broadcaster]"
+        ]
+      },
+      {
+        "name": "Blitzkrieg Doctrine",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Total War Economy"
+        ],
+        "uniques": [
+          "[+1] Movement for all [Armored] units"
+        ]
+      },
+      {
+        "name": "Secret Police",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "State Propaganda"
+        ],
+        "uniques": [
+          "[-25]% Unhappiness from [Population] in all cities"
+        ]
+      },
+      {
+        "name": "Authoritarianism Finisher",
+        "uniques": [
+          "[+25]% Strength vs [City]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "European Integration",
+    "era": "Cold War Era",
+    "uniques": [
+      "[+20]% [Science] in all cities",
+      "[+20]% [Gold] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Coal and Steel Community",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+3 Production] in all cities",
+          "[+3 Gold] in all cities"
+        ]
+      },
+      {
+        "name": "Schengen Open Borders",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+3 Happiness] in all cities"
+        ]
+      },
+      {
+        "name": "Single European Currency",
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+          "Coal and Steel Community"
+        ],
+        "uniques": [
+          "[+30]% [Gold] in all cities"
+        ]
+      },
+      {
+        "name": "European Research Area",
+        "row": 2,
+        "column": 2,
+        "prerequisites": [
+          "Schengen Open Borders"
+        ],
+        "uniques": [
+          "[+30]% [Science] in all cities"
+        ]
+      },
+      {
+        "name": "European Integration Finisher",
+        "uniques": [
+          "Resting point for Influence with City-States is increased by [30]"
+        ]
+      }
+    ]
+  }
+]

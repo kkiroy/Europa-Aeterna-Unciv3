@@ -1,0 +1,495 @@
+[
+  {
+    "name": "Fairground",
+    "cost": 65,
+    "maintenance": 1,
+    "gold": 2,
+    "food": 1,
+    "requiredTech": "Feudalism",
+    "uniques": [
+      "[+1 Gold] from [Chernozem Wheat] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Blacksmith Forge",
+    "cost": 85,
+    "maintenance": 1,
+    "production": 2,
+    "requiredTech": "Iron Working",
+    "uniques": [
+      "[+1 Production] from [Iron] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Armorers Guild",
+    "cost": 120,
+    "maintenance": 2,
+    "production": 2,
+    "requiredBuilding": "Blacksmith Forge",
+    "requiredTech": "Craft Guilds",
+    "uniques": [
+      "New [Melee] units start with [15] XP in this city",
+      "Consumes [1] [Iron]"
+    ]
+  },
+  {
+    "name": "Gunpowder Mill",
+    "cost": 180,
+    "maintenance": 2,
+    "production": 3,
+    "requiredTech": "Gunpowder",
+    "uniques": [
+      "New [Gunpowder] units start with [15] XP in this city",
+      "Consumes [1] [Saltpeter]"
+    ]
+  },
+  {
+    "name": "Colonial Trading Post",
+    "cost": 220,
+    "maintenance": 2,
+    "gold": 4,
+    "happiness": 1,
+    "requiredTech": "Chartered Companies",
+    "uniques": [
+      "Must be built on coast",
+      "[+2 Gold] from [Spices and Tea] tiles worked by this city",
+      "[+2 Gold] from [Cotton and Tobacco] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Textile Manufactory",
+    "cost": 280,
+    "maintenance": 2,
+    "production": 3,
+    "gold": 2,
+    "requiredTech": "Manufactories",
+    "uniques": [
+      "[+2 Gold] from [Fine Wool and Cloth] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "European Stock Exchange",
+    "cost": 360,
+    "maintenance": 3,
+    "gold": 5,
+    "percentStatBonus": {
+      "gold": 25
+    },
+    "requiredTech": "Stock Exchanges",
+    "requiredBuilding": "Textile Manufactory",
+    "uniques": []
+  },
+  {
+    "name": "Railway Hub",
+    "cost": 420,
+    "maintenance": 3,
+    "production": 4,
+    "gold": 2,
+    "percentStatBonus": {
+      "production": 15
+    },
+    "requiredTech": "Railways",
+    "uniques": [
+      "Consumes [1] [Coal]"
+    ]
+  },
+  {
+    "name": "Heavy Industrial Factory",
+    "cost": 480,
+    "maintenance": 4,
+    "production": 6,
+    "unhappiness": 1,
+    "percentStatBonus": {
+      "production": 20
+    },
+    "requiredTech": "Steam Engine",
+    "requiredBuilding": "Railway Hub",
+    "uniques": [
+      "Consumes [1] [Coal]"
+    ]
+  },
+  {
+    "name": "Oil Refinery",
+    "cost": 580,
+    "maintenance": 4,
+    "production": 5,
+    "gold": 3,
+    "requiredTech": "Combustion Engine",
+    "uniques": [
+      "Consumes [1] [Oil]",
+      "[+2 Production] from [Oil] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Armored Vehicle Plant",
+    "cost": 650,
+    "maintenance": 5,
+    "production": 6,
+    "requiredTech": "Armored Warfare",
+    "requiredBuilding": "Oil Refinery",
+    "uniques": [
+      "New [Armored] units start with [30] XP in this city",
+      "Consumes [1] [Aluminum]"
+    ]
+  },
+  {
+    "name": "Nuclear Power Plant",
+    "cost": 850,
+    "maintenance": 5,
+    "production": 8,
+    "science": 4,
+    "percentStatBonus": {
+      "production": 25
+    },
+    "requiredTech": "Nuclear Physics",
+    "uniques": [
+      "Consumes [1] [Uranium]"
+    ]
+  },
+  {
+    "name": "Royal Embassy",
+    "cost": 140,
+    "maintenance": 1,
+    "culture": 2,
+    "gold": 1,
+    "requiredTech": "Westphalian Diplomacy",
+    "uniques": [
+      "[+10]% [Culture] in this city",
+      "[+15]% [Gold] from [City-State] trade routes"
+    ]
+  },
+  {
+    "name": "Viceroyalty Governorate",
+    "cost": 160,
+    "maintenance": 2,
+    "production": 2,
+    "gold": 2,
+    "requiredTech": "Westphalian Diplomacy",
+    "uniques": [
+      "Reduces unhappiness from occupied population by [50]%"
+    ]
+  },
+  {
+    "name": "Secret Chancellery",
+    "cost": 260,
+    "maintenance": 3,
+    "science": 2,
+    "culture": 2,
+    "requiredTech": "Constitutional Law",
+    "uniques": [
+      "Enemy spies operate [25]% slower in this city"
+    ]
+  },
+  {
+    "name": "Printing Propaganda Bureau",
+    "cost": 190,
+    "maintenance": 2,
+    "culture": 3,
+    "happiness": 1,
+    "requiredTech": "Printing Press",
+    "uniques": [
+      "[+15]% [Culture] in this city"
+    ]
+  },
+  {
+    "name": "National Radio Broadcaster",
+    "cost": 520,
+    "maintenance": 3,
+    "culture": 5,
+    "happiness": 2,
+    "requiredTech": "Mass Media and Radio",
+    "uniques": [
+      "[+25]% [Culture] in this city"
+    ]
+  },
+  {
+    "name": "Dynastic Marriage Pact",
+    "cost": 240,
+    "isNationalWonder": true,
+    "culture": 4,
+    "happiness": 3,
+    "requiredTech": "Chivalry and Crusades",
+    "uniques": [
+      "[+25]% [Culture] in this city",
+      "Resting point for Influence with City-States is increased by [15]"
+    ]
+  },
+  {
+    "name": "Personal Union Chancellery",
+    "cost": 380,
+    "isNationalWonder": true,
+    "gold": 5,
+    "culture": 3,
+    "happiness": 2,
+    "requiredTech": "Renaissance Humanism",
+    "uniques": [
+      "[-25]% Unhappiness from [Occupied] Cities"
+    ]
+  },
+  {
+    "name": "League of Nations Assembly",
+    "cost": 780,
+    "isNationalWonder": true,
+    "culture": 6,
+    "science": 4,
+    "happiness": 3,
+    "requiredTech": "United Nations",
+    "uniques": [
+      "Resting point for Influence with City-States is increased by [20]",
+      "[+25]% [Gold] in this city during Golden Ages"
+    ]
+  },
+  {
+    "name": "European Common Market HQ",
+    "cost": 950,
+    "isNationalWonder": true,
+    "gold": 12,
+    "production": 6,
+    "science": 6,
+    "requiredTech": "European Common Market",
+    "uniques": [
+      "[+25]% [Gold] in all cities",
+      "[+15]% [Production] in all cities"
+    ]
+  },
+  {
+    "name": "Princely Court",
+    "replaces": "Fairground",
+    "uniqueTo": "Kyivan Rus",
+    "cost": 60,
+    "maintenance": 0,
+    "gold": 2,
+    "culture": 2,
+    "food": 1,
+    "requiredTech": "Feudalism",
+    "uniques": [
+      "[+1 Gold] from [Chernozem Wheat] tiles worked by this city",
+      "[+1 Culture] if built next to a river"
+    ]
+  },
+  {
+    "name": "Cossack Sich",
+    "replaces": "Armorers Guild",
+    "uniqueTo": "Kyivan Rus",
+    "cost": 110,
+    "maintenance": 1,
+    "production": 3,
+    "culture": 2,
+    "requiredTech": "Craft Guilds",
+    "uniques": [
+      "New [Melee] units start with [25] XP in this city",
+      "New [Mounted] units start with [25] XP in this city"
+    ]
+  },
+  {
+    "name": "Enlightenment Salon",
+    "replaces": "Printing Propaganda Bureau",
+    "uniqueTo": "France",
+    "cost": 180,
+    "maintenance": 1,
+    "culture": 5,
+    "science": 2,
+    "happiness": 1,
+    "requiredTech": "Printing Press",
+    "uniques": [
+      "[+25]% [Culture] in this city"
+    ]
+  },
+  {
+    "name": "Imperial Diet",
+    "replaces": "Royal Embassy",
+    "uniqueTo": "Holy Roman Empire",
+    "cost": 135,
+    "maintenance": 1,
+    "culture": 2,
+    "production": 2,
+    "requiredTech": "Westphalian Diplomacy",
+    "uniques": [
+      "Resting point for Influence with City-States is increased by [10]",
+      "[+10]% [Production] in this city"
+    ]
+  },
+  {
+    "name": "Ruhr Coal Mine",
+    "replaces": "Heavy Industrial Factory",
+    "uniqueTo": "Holy Roman Empire",
+    "cost": 450,
+    "maintenance": 3,
+    "production": 8,
+    "percentStatBonus": {
+      "production": 25
+    },
+    "requiredTech": "Steam Engine",
+    "uniques": [
+      "[+2 Production] from [Coal] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "East India Company",
+    "replaces": "Colonial Trading Post",
+    "uniqueTo": "Great Britain",
+    "cost": 200,
+    "maintenance": 1,
+    "gold": 6,
+    "happiness": 2,
+    "requiredTech": "Chartered Companies",
+    "uniques": [
+      "Must be built on coast",
+      "[+25]% [Gold] in this city"
+    ]
+  },
+  {
+    "name": "Casa de Contratacion",
+    "replaces": "Colonial Trading Post",
+    "uniqueTo": "Spain",
+    "cost": 210,
+    "maintenance": 1,
+    "gold": 5,
+    "faith": 3,
+    "requiredTech": "Chartered Companies",
+    "uniques": [
+      "[+3 Gold] from [New World Silver and Gold] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Szlachta Manor",
+    "replaces": "Fairground",
+    "uniqueTo": "Polish-Lithuanian Commonwealth",
+    "cost": 65,
+    "maintenance": 1,
+    "gold": 2,
+    "culture": 2,
+    "food": 1,
+    "requiredTech": "Feudalism",
+    "uniques": [
+      "[+1 Culture] from [Pasture] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Hofburg Chancellery",
+    "replaces": "Royal Embassy",
+    "uniqueTo": "Habsburg Austria",
+    "cost": 130,
+    "maintenance": 1,
+    "culture": 3,
+    "happiness": 2,
+    "requiredTech": "Westphalian Diplomacy",
+    "uniques": [
+      "Resting point for Influence with City-States is increased by [15]"
+    ]
+  },
+  {
+    "name": "Venetian Arsenal",
+    "replaces": "Blacksmith Forge",
+    "uniqueTo": "Italian Republics",
+    "cost": 85,
+    "maintenance": 1,
+    "production": 3,
+    "gold": 2,
+    "requiredTech": "Iron Working",
+    "uniques": [
+      "Must be built on coast",
+      "[+25]% [Production] when constructing [Water] units"
+    ]
+  },
+  {
+    "name": "Riksdag Ting",
+    "replaces": "Fairground",
+    "uniqueTo": "Sweden",
+    "cost": 65,
+    "maintenance": 1,
+    "gold": 2,
+    "science": 2,
+    "happiness": 1,
+    "requiredTech": "Feudalism",
+    "uniques": []
+  },
+  {
+    "name": "Ottoman Caravanserai",
+    "replaces": "Fairground",
+    "uniqueTo": "Ottoman Empire",
+    "cost": 65,
+    "maintenance": 0,
+    "gold": 3,
+    "food": 1,
+    "requiredTech": "Feudalism",
+    "uniques": [
+      "[+2 Gold] from [Wine and Silk] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Bibliotheca Corviniana",
+    "replaces": "Printing Propaganda Bureau",
+    "uniqueTo": "Kingdom of Hungary",
+    "cost": 185,
+    "maintenance": 1,
+    "culture": 3,
+    "science": 4,
+    "requiredTech": "Printing Press",
+    "uniques": [
+      "[+15]% [Science] in this city"
+    ]
+  },
+  {
+    "name": "Constantinople Hippodrome",
+    "replaces": "Fairground",
+    "uniqueTo": "Byzantine Empire",
+    "cost": 65,
+    "maintenance": 1,
+    "gold": 2,
+    "culture": 2,
+    "happiness": 2,
+    "requiredTech": "Feudalism",
+    "uniques": []
+  },
+  {
+    "name": "Hanseatic Kontor",
+    "replaces": "Colonial Trading Post",
+    "uniqueTo": "Netherlands and Hansa",
+    "cost": 195,
+    "maintenance": 1,
+    "gold": 6,
+    "production": 2,
+    "requiredTech": "Chartered Companies",
+    "uniques": [
+      "[+2 Gold] from [Salt and Herring] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Muscovite Kremlin",
+    "replaces": "Viceroyalty Governorate",
+    "uniqueTo": "Tsardom of Muscovy",
+    "cost": 160,
+    "maintenance": 2,
+    "production": 3,
+    "cityStrength": 8,
+    "requiredTech": "Westphalian Diplomacy",
+    "uniques": [
+      "Reduces unhappiness from occupied population by [50]%"
+    ]
+  },
+  {
+    "name": "Trakai Castle",
+    "replaces": "Blacksmith Forge",
+    "uniqueTo": "Grand Duchy of Lithuania",
+    "cost": 85,
+    "maintenance": 1,
+    "production": 2,
+    "culture": 2,
+    "cityStrength": 5,
+    "requiredTech": "Iron Working",
+    "uniques": []
+  },
+  {
+    "name": "Bohemian Glassworks",
+    "replaces": "Textile Manufactory",
+    "uniqueTo": "Kingdom of Bohemia",
+    "cost": 270,
+    "maintenance": 2,
+    "production": 4,
+    "gold": 3,
+    "science": 2,
+    "requiredTech": "Manufactories",
+    "uniques": []
+  }
+]

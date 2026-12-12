@@ -1,0 +1,57 @@
+[
+  {
+    "name": "European Field Tactics",
+    "prerequisites": [],
+    "unitTypes": [
+      "Melee",
+      "Gunpowder",
+      "Armored"
+    ],
+    "uniques": [
+      "[+15]% Strength when fighting in [Open] terrain"
+    ]
+  },
+  {
+    "name": "Siege Engineering",
+    "prerequisites": [],
+    "unitTypes": [
+      "Siege",
+      "Gunpowder"
+    ],
+    "uniques": [
+      "[+25]% Strength vs [City]"
+    ]
+  },
+  {
+    "name": "Varangian Raiding",
+    "prerequisites": [],
+    "unitTypes": [
+      "Melee"
+    ],
+    "uniques": [
+      "No movement cost to pillage",
+      "Can attack across rivers without penalty"
+    ]
+  },
+  {
+    "name": "Hussar Shock Charge",
+    "prerequisites": [],
+    "unitTypes": [
+      "Mounted",
+      "Armored"
+    ],
+    "uniques": [
+      "[+20]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Diplomatic Immunity",
+    "prerequisites": [],
+    "unitTypes": [
+      "Civilian"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ]
+  }
+]
